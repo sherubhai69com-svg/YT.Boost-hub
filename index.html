@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YT Boost Hub — Real YouTube Community</title>
+<style>
+:root{--bg:#090b16;--panel:#151a2b;--line:#303957;--red:#ff263d;--gold:#ffd43b;--muted:#b9c2d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0,#26122b 0,transparent 35%),var(--bg);color:#f7f8ff;font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+.wrap{width:min(1100px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1px solid #282d43;gap:15px;position:relative}
+.brand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:900}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#ff344a,#b9001b);display:grid;place-items:center;font-size:25px;box-shadow:0 6px 24px #ff263d55}
+.navlinks{display:flex;align-items:center;gap:18px}.nav a{color:#e5e9f5;text-decoration:none;font-size:14px}.nav a:hover{color:#ff7180}
+.menuBtn{display:none;background:#20263a;color:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:22px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:48px 0 32px}.eyebrow{color:var(--gold);font-weight:bold}.hero h1{font-size:clamp(34px,6vw,62px);line-height:1.15;margin:10px 0}.hero h1 span{color:var(--red)}.lead{color:var(--muted);font-size:18px}.pill{display:inline-block;border:1px solid #3b5269;border-radius:30px;padding:7px 15px;margin-top:12px;color:#baffc7;background:#10251c}
+.panel{background:linear-gradient(145deg,#1a2034,#101525);border:1px solid var(--line);border-radius:22px;padding:23px;box-shadow:0 18px 50px #0005;margin:18px 0}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:#0c1120;border:1px solid #303956;border-radius:15px;padding:15px;text-align:center}.stat b{display:block;font-size:27px;color:var(--gold)}.stat small{color:var(--muted)}
+h2{font-size:25px;margin:0 0 10px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}label{font-size:14px;color:#dce3f5}
+input,textarea{width:100%;border:1px solid #46516f;background:#0c1120;color:white;border-radius:11px;padding:12px;font:inherit;direction:ltr;text-align:left}input:focus,textarea:focus{outline:2px solid #ff5266}
+.btn{border:0;border-radius:12px;padding:12px 19px;background:linear-gradient(90deg,#ff243d,#d90027);color:white;font-weight:bold;font-size:15px;cursor:pointer}.btn.secondary{background:#26334f;border:1px solid #485777}.hint{font-size:12px;color:var(--muted)}.notice{border-left:4px solid var(--gold);background:#292416;padding:12px 15px;border-radius:10px;color:#fff0b0;margin:16px 0}
+.result{display:none;margin-top:15px;background:#10251c;border:1px solid #28764b;padding:14px;border-radius:12px}.result a{color:#9ed5ff;overflow-wrap:anywhere}
+.videoGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}.videoCard{background:#0d1221;border:1px solid #303956;border-radius:16px;padding:13px;min-width:0}.player{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000}.videoCard h3{font-size:17px;margin:8px 0 2px}.videoCard p{font-size:13px;color:var(--muted);margin:3px 0}.videoCard a{color:#9ed5ff;font-size:13px}.empty{padding:22px;text-align:center;color:var(--muted);border:1px dashed #46516f;border-radius:14px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:25px 0}.feature{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}.feature strong{display:block}.feature p{margin:5px 0 0;color:var(--muted);font-size:14px}
+footer{text-align:center;color:var(--muted);border-top:1px solid #282d43;padding:25px 0;margin-top:35px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:30px}.features{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.panel{padding:17px}.menuBtn{display:block}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;z-index:5;background:#151a2b;border:1px solid var(--line);border-radius:13px;padding:15px;flex-direction:column;align-items:stretch;gap:12px}.navlinks.open{display:flex}.navlinks a{padding:7px}.videoGrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#home" style="text-decoration:none;color:white"><div class="logo">▶</div><span>YT <span style="color:#ff344a">BOOST</span> HUB</span></a>
+  <button class="menuBtn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="navlinks" id="navlinks">
+    <a href="#home">Home</a><a href="#submit">Submit a Video</a><a href="#videos">Watch Videos</a><a href="#guide">How It Works</a>
+  </nav>
+</header>
+<main class="wrap" id="home">
+<section class="hero">
+ <div><div class="eyebrow">A Community for Real Creators</div>
+  <h1>Grow Your YouTube Channel <span>Organically</span></h1>
+  <p class="lead">Share your channel and videos, reach new viewers, and create content that people choose to watch because they are genuinely interested.</p>
+  <div class="pill">✓ No bots • No fake engagement</div>
+ </div>
+ <div class="panel">
+  <h2>YouTube Partner Program Goals</h2>
+  <div class="stats"><div class="stat"><b>1,000</b><small>A common subscriber milestone</small></div><div class="stat"><b>4,000</b><small>A common public watch-hour milestone</small></div></div>
+  <p class="hint">These numbers do not guarantee eligibility. Check YouTube's current requirements for your country and channel.</p>
+ </div>
+</section>
+<section class="panel" id="submit">
+ <h2>Submit Your Video to the Community</h2>
+ <p class="hint">Enter your channel name, channel link, video link, and video title.</p>
+ <form id="videoForm" class="formgrid">
+  <div class="field"><label for="creator">Channel Name</label><input id="creator" required maxlength="70" placeholder="e.g. My Gaming Channel"></div>
+  <div class="field"><label for="channel">YouTube Channel URL</label><input id="channel" type="url" required placeholder="https://www.youtube.com/@..."></div>
+  <div class="field full"><label for="videoTitle">Video Title</label><input id="videoTitle" required maxlength="100" placeholder="Enter your video title"></div>
+  <div class="field full"><label for="video">YouTube Video URL</label><input id="video" type="url" required placeholder="https://youtu.be/..."></div>
+  <div class="field full"><label for="about">About This Video (Optional)</label><textarea id="about" rows="3" maxlength="240" placeholder="Write a short description"></textarea></div>
+  <div class="field full"><button class="btn" type="submit">Add Video</button></div>
+ </form>
+ <div class="result" id="result" aria-live="polite"></div>
+ <p class="hint">In this demo, submitted videos are saved only in this device's browser. An online database will be needed to share submissions with all visitors.</p>
+</section>
+<section class="panel" id="videos">
+ <h2>Community Videos</h2>
+ <p class="hint">Watch videos because you are interested. Subscribing or watching a video all the way through is never required.</p>
+ <div id="videoList" class="videoGrid"><div class="empty">No videos have been added yet.</div></div>
+</section>
+<section class="features" id="guide">
+ <div class="feature"><strong>1. Share Your Links</strong><p>Submit your channel and video links.</p></div>
+ <div class="feature"><strong>2. Discover Videos</strong><p>Choose videos from the community that interest you.</p></div>
+ <div class="feature"><strong>3. Build a Real Audience</strong><p>Attract returning viewers with interesting, useful, high-quality content.</p></div>
+</section>
+<div class="notice">We do not guarantee subscribers or watch hours. Do not use sub-for-sub, watch-time exchanges, bots, auto-refresh, or artificial views.</div>
+</main>
+<footer>YT Boost Hub • Real Viewers, Real Community</footer>
+<script>
+const $=id=>document.getElementById(id);
+$('menuBtn').addEventListener('click',()=>{
+ const open=$('navlinks').classList.toggle('open');
+ $('menuBtn').setAttribute('aria-expanded',String(open));
+ $('menuBtn').textContent=open?'✕':'☰';
+});
+document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>{
+ $('navlinks').classList.remove('open');$('menuBtn').setAttribute('aria-expanded','false');$('menuBtn').textContent='☰';
+}));
+function youtubeId(raw){
+ try{
+  const u=new URL(raw);let id='';
+  if(u.hostname==='youtu.be'||u.hostname==='www.youtu.be') id=u.pathname.split('/').filter(Boolean)[0]||'';
+  else if(['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname)){
+   if(u.pathname==='/watch')id=u.searchParams.get('v')||'';
+   else {const parts=u.pathname.split('/').filter(Boolean);if(['shorts','embed','live'].includes(parts[0]))id=parts[1]||'';}
+  }
+  return /^[A-Za-z0-9_-]{11}$/.test(id)?id:null;
+ }catch{return null}
+}
+function validChannel(raw){try{const u=new URL(raw);return ['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname)&&(u.pathname.startsWith('/@')||u.pathname.startsWith('/channel/')||u.pathname.startsWith('/c/')||u.pathname.startsWith('/user/'))}catch{return false}}
+function getVideos(){try{return JSON.parse(localStorage.getItem('ytBoostVideos')||'[]')}catch{return []}}
+function renderVideos(){
+ const list=$('videoList'),items=getVideos();list.replaceChildren();
+ if(!items.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='No videos have been added yet.';list.append(empty);return}
+ items.slice().reverse().forEach(item=>{
+  const card=document.createElement('article');card.className='videoCard';
+  const frame=document.createElement('iframe');frame.className='player';frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(item.id);frame.title=item.title;frame.loading='lazy';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.allowFullscreen=true;
+  const h=document.createElement('h3');h.textContent=item.title;
+  const p=document.createElement('p');p.textContent='Channel: '+item.creator;
+  const desc=document.createElement('p');desc.textContent=item.about||'';
+  const ch=document.createElement('a');ch.href=item.channel;ch.target='_blank';ch.rel='noopener';ch.textContent='Visit Channel';
+  const br=document.createElement('br');const original=document.createElement('a');original.href=item.video;original.target='_blank';original.rel='noopener';original.textContent='Open Video on YouTube';
+  card.append(frame,h,p,desc,ch,br,original);list.append(card);
+ });
+}
+$('videoForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const creator=$('creator').value.trim(),channel=$('channel').value.trim(),title=$('videoTitle').value.trim(),video=$('video').value.trim(),about=$('about').value.trim(),id=youtubeId(video);
+ const result=$('result');result.style.display='block';
+ if(!validChannel(channel)||!id){result.textContent='Please enter a valid YouTube channel URL and a valid video or Shorts URL.';return}
+ const items=getVideos();items.push({creator,channel,title,video,about,id,createdAt:Date.now()});
+ try{localStorage.setItem('ytBoostVideos',JSON.stringify(items));result.textContent='Your video has been added to this device’s browser. View it in the Community Videos section.';$('videoForm').reset();renderVideos();}
+ catch{result.textContent='There is not enough available storage in this browser. Check your available space.'}
+});
+renderVideos();
+</script>
+</body></html>
